@@ -12,10 +12,12 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
+```python
 import numpy as np
 array=np.array(eval(input()))
 print("og array\n",array)
 print("sorted array\n",np.sort(array,axis=0))
+```
 ## Output
 <img width="580" height="401" alt="image" src="https://github.com/user-attachments/assets/e03d9ae8-4d48-4c17-8979-172b8c3edcf7" />
 
